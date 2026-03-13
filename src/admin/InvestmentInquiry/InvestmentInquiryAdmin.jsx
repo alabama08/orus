@@ -19,7 +19,7 @@ const InvestmentInquiryAdmin = () => {
   const [isDeleteDialogOpen, setIsDeleteDialogOpen] = useState(false);
   const fileInputRef = useRef(null);
 
-  const API_URL = import.meta.env.VITE_API_URL || 'https://orus-home.onrender.com';
+  const API_URL = import.meta.env.VITE_API_URL || 'https://orus-api.onrender.com';
 
   useEffect(() => {
     fetchInquiries();

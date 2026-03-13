@@ -4,7 +4,7 @@ import { toast } from 'react-toastify';
 import './COFOAdminDashboard.css';
 
 // API base URL configuration
-axios.defaults.baseURL = 'https://orus-home.onrender.com';
+axios.defaults.baseURL = 'https://orus-api.onrender.com';
 
 // Enhanced Modal Component
 const Modal = ({ isOpen, onClose, children }) => {

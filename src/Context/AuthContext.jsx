@@ -11,7 +11,7 @@ export const AuthProvider = ({ children }) => {
 
   // Create axios instance with base configuration
   const api = axios.create({
-    baseURL: 'https://orus-home.onrender.com/api/auth',
+    baseURL: 'https://orus-api.onrender.com/api/auth',
     headers: {
       'Content-Type': 'application/json',
     },

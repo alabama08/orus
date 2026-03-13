@@ -6,7 +6,7 @@ import './EstateDevelopmentPage.css';
 import estateImage from '../../../public/Images/real estate.jpg';
 import parkImage from '../../../public/Images/park2.jpg';
 
-const API_URL = import.meta.env.VITE_API_URL || 'https://orus-home.onrender.com';
+const API_URL = import.meta.env.VITE_API_URL || 'https://orus-api.onrender.com';
 
 // Estate Development Data
 const developmentServices = [
